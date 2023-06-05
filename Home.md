@@ -14,3 +14,7 @@ crontab -e
 ```
 
 ### api gateway 실행 스크립트에 keystore 위치 및 비밀번호 설정
+
+/etc/letsencrypt/live/api.134.works 에 있던 keystore파일을 스프링부트가 못읽어서
+
+게이트웨이 deploy하는 경로로 복사해서 권한 부여했음
